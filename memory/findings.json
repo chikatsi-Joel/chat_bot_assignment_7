@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2026-06-21T10:00:00Z",
+    "topic": "Context Rot in LLMs",
+    "summary": "Large language models suffer from 'context rot' when conversation history exceeds their context window. Older messages are dropped, causing the model to forget prior turns. Mitigation strategies include summarization, vector retrieval, and external memory stores.",
+    "source_urls": ["https://arxiv.org/abs/2307.03172"],
+    "tags": ["llm", "context", "memory", "architecture"]
+  },
+  {
+    "id": 2,
+    "timestamp": "2026-06-21T10:05:00Z",
+    "topic": "Agentic Tool Use Patterns",
+    "summary": "Tool-augmented LLMs follow a ReAct loop: reason about what to do, act by calling a tool, observe the result, and repeat. Key tools in research agents are web search, code execution, and persistent memory write/read. The pattern dramatically extends what a single model call can accomplish.",
+    "source_urls": ["https://react-lm.github.io/"],
+    "tags": ["agents", "tool-use", "react", "architecture"]
+  },
+  {
+    "id": 3,
+    "timestamp": "2026-06-21T10:12:00Z",
+    "topic": "Multi-Agent Memory Architectures",
+    "summary": "Effective multi-agent systems separate short-term (in-context) memory from long-term (external) memory. Writer agents persist structured findings; reader agents synthesize across sessions. JSON files, vector databases, and relational stores are all viable backends depending on scale.",
+    "source_urls": [],
+    "tags": ["multi-agent", "memory", "architecture", "design"]
+  }
+]
